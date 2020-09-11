@@ -1,8 +1,10 @@
 # Goal
-Create the poll for ask the visitor about (will be fill later.)
+Create the poll for ask the visitor about gender, brand, programming language, and years in the university.
 # Features
 (will be add soon)
 # Acceptance Criteria
-The poll will done after 15 visitor done the poll.
+The visitor can answer the poll question and know the number of voter in each choice.
 # Retrospective
-(will be add soon)
+- what went right: poll can run correctly and the user can answer the poll.
+- what went wrong: a lot of problem while developing the poll such as folder overlapped, gif file overlapped with the poll questions, and can not run the server from the some bug.
+- what are the improvements that: have to concentrate with the code more. read the instruction carefully.
