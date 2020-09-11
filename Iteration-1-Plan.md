@@ -1,7 +1,7 @@
 # Goal
 Create the poll for ask the visitor about gender, brand, programming language, and years in the university.
 # Features
-(will be add soon)
+Poll with interesting question.
 # Acceptance Criteria
 The visitor can answer the poll question and know the number of voter in each choice.
 # Retrospective
